@@ -1,0 +1,10 @@
+{
+  "name": "Bani Nasir & Rohmat",
+  "short_name": "NR",
+  "description": "Aplikasi pencatatan keluarga dan silsilah Bani Nasir & Rohmat",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#0A7C6E",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
